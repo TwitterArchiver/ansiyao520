@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468883359090630657",
+    "conversation_id": "2121794983250612592",
+    "created_at": "2026-11-15T07:15:48.000Z",
+    "display_text_range": [
+      12,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T08:15:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121864730956722415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2067405822498586624",
+          "start": 0,
+          "username": "likliuying"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121864730956722415",
+    "in_reply_to_user_id": "2067405822498586624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121794983250612592",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@likliuying 你可以跟学医生的爸爸说你肚子好疼不想上学。这样爸爸就会切掉你的阑尾了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468883359090630657",
+        "conversation_id": "2121794983250612592",
+        "created_at": "2026-11-15T07:15:48.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:15:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121864730956722415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2067405822498586624",
+              "start": 0,
+              "username": "likliuying"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121864730956722415",
+        "in_reply_to_user_id": "2067405822498586624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121794983250612592",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@likliuying 你可以跟学医生的爸爸说你肚子好疼不想上学。这样爸爸就会切掉你的阑尾了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2067405822498586624",
+        "conversation_id": "2121794983250612592",
+        "created_at": "2026-11-15T02:38:39.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:38:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121794983250612592"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121794983250612592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有点…不想要…自己的肠胃了…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T10:01:19.000Z",
+        "description": "想和小药娘🍥贴贴互fo～梦想是成为身体能自产雌激素的女孩子🏳️‍⚧️\n主人@nargiti/闺蜜@congng1327122/御用读者@zhuangxuexin/闺蜜@magkyusejinki/老婆@s00053233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 37,
+                "username": "nargiti"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "congng1327122"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "zhuangxuexin"
+              },
+              {
+                "end": 97,
+                "start": 83,
+                "username": "magkyusejinki"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "s00053233"
+              }
+            ]
+          }
+        },
+        "id": "1468883359090630657",
+        "is_identity_verified": false,
+        "location": "Stadtverband Saarbrücken, Saar",
+        "most_recent_tweet_id": "2121864730956722415",
+        "name": "安。",
+        "pinned_tweet_id": "2093966848358564277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468883359090630657/1646122098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093969952533536768/3JPhcmKn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 2712,
+          "like_count": 32221,
+          "listed_count": 0,
+          "media_count": 323,
+          "tweet_count": 2055
+        },
+        "url": "",
+        "username": "ansiyao520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T00:36:19.000Z",
+        "description": "不会社交，只会一个人缩在角落当个透明人看世界",
+        "id": "2067405822498586624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121834896243163473",
+        "name": "星曦月",
+        "pinned_tweet_id": "2115040812606304680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067405822498586624/1783527015",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067406250070224896/xQ1GKOFi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 75,
+          "like_count": 550,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 469
+        },
+        "url": "",
+        "username": "likliuying",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

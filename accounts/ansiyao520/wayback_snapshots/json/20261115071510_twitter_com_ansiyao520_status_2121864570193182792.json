@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468883359090630657",
+    "conversation_id": "2121630896520585447",
+    "created_at": "2026-11-15T07:15:10.000Z",
+    "display_text_range": [
+      16,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T08:15:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121864570193182792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2113284221477519360",
+          "start": 0,
+          "username": "MapleSugar1980"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121864570193182792",
+    "in_reply_to_user_id": "2113284221477519360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121630896520585447",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MapleSugar1980 你一直都是。只是你把好的自己和坏的自己对立了起来，拼了命的想铲除自己。其实好的坏的都是你。本就没有什么区别。一切都是你人格的一体两面。就看你什么时候能够统摄自己的人格了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468883359090630657",
+        "conversation_id": "2121630896520585447",
+        "created_at": "2026-11-15T07:15:10.000Z",
+        "display_text_range": [
+          16,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:15:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121864570193182792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2113284221477519360",
+              "start": 0,
+              "username": "MapleSugar1980"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121864570193182792",
+        "in_reply_to_user_id": "2113284221477519360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121630896520585447",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MapleSugar1980 你一直都是。只是你把好的自己和坏的自己对立了起来，拼了命的想铲除自己。其实好的坏的都是你。本就没有什么区别。一切都是你人格的一体两面。就看你什么时候能够统摄自己的人格了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113284221477519360",
+        "conversation_id": "2121630896520585447",
+        "created_at": "2026-11-14T15:46:38.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:46:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121630896520585447"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121630896520585447",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 170,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想咱这样糟糕的人也能成为闯入别人生活的天使吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T10:01:19.000Z",
+        "description": "想和小药娘🍥贴贴互fo～梦想是成为身体能自产雌激素的女孩子🏳️‍⚧️\n主人@nargiti/闺蜜@congng1327122/御用读者@zhuangxuexin/闺蜜@magkyusejinki/老婆@s00053233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 37,
+                "username": "nargiti"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "congng1327122"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "zhuangxuexin"
+              },
+              {
+                "end": 97,
+                "start": 83,
+                "username": "magkyusejinki"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "s00053233"
+              }
+            ]
+          }
+        },
+        "id": "1468883359090630657",
+        "is_identity_verified": false,
+        "location": "Stadtverband Saarbrücken, Saar",
+        "most_recent_tweet_id": "2121864570193182792",
+        "name": "安。",
+        "pinned_tweet_id": "2093966848358564277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468883359090630657/1646122098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093969952533536768/3JPhcmKn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 2712,
+          "like_count": 32218,
+          "listed_count": 0,
+          "media_count": 323,
+          "tweet_count": 2054
+        },
+        "url": "",
+        "username": "ansiyao520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T15:01:03.000Z",
+        "description": "出生:2009.04.16｜HRT:——｜无证含糖(中断)｜Like:音乐 植物 UT&AUs｜od｜闺蜜:@ansiyao520｜姐姐:@KanoYumoe @LingYuqiu0612 @AmiyaArkCat｜妹妹:@cqbr2375 @miam1ku｜QQ:3783134292",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "ansiyao520"
+              },
+              {
+                "end": 79,
+                "start": 69,
+                "username": "KanoYumoe"
+              },
+              {
+                "end": 94,
+                "start": 80,
+                "username": "LingYuqiu0612"
+              },
+              {
+                "end": 107,
+                "start": 95,
+                "username": "AmiyaArkCat"
+              },
+              {
+                "end": 120,
+                "start": 111,
+                "username": "cqbr2375"
+              },
+              {
+                "end": 129,
+                "start": 121,
+                "username": "miam1ku"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Magkyusejinki",
+                "end": 23,
+                "expanded_url": "http://t.me/Magkyusejinki",
+                "start": 0,
+                "url": "https://t.co/JNNro12blJ"
+              }
+            ]
+          }
+        },
+        "id": "2113284221477519360",
+        "is_identity_verified": false,
+        "location": "索科特拉岛",
+        "most_recent_tweet_id": "2121834635835629580",
+        "name": "枫糖MapleSugar🍥🏳️‍⚧️(3.0)",
+        "pinned_tweet_id": "2119377137375535337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113284221477519360/1792681583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118060830491295744/4YkubWPm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 448,
+          "like_count": 4768,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 397
+        },
+        "url": "https://t.co/JNNro12blJ",
+        "username": "MapleSugar1980",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468883359090630657",
+    "conversation_id": "2117488345203028292",
+    "created_at": "2026-11-03T19:57:55.000Z",
+    "display_text_range": [
+      12,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T20:57:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117707869546332218"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2028509490119864324",
+          "start": 0,
+          "username": "Yuhane_ZZZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117707869546332218",
+    "in_reply_to_user_id": "2028509490119864324",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117488345203028292",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuhane_ZZZ 不行。不许割手。就要躺在床上感受原汁原味的痛苦。享受那种痛苦至极想死的感觉。这比割手释放情绪爽多啦。等在床上难受得死去活来的时候。人才能理解自己的情绪。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468883359090630657",
+        "conversation_id": "2117488345203028292",
+        "created_at": "2026-11-03T19:57:55.000Z",
+        "display_text_range": [
+          12,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T20:57:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117707869546332218"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2028509490119864324",
+              "start": 0,
+              "username": "Yuhane_ZZZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117707869546332218",
+        "in_reply_to_user_id": "2028509490119864324",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117488345203028292",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuhane_ZZZ 不行。不许割手。就要躺在床上感受原汁原味的痛苦。享受那种痛苦至极想死的感觉。这比割手释放情绪爽多啦。等在床上难受得死去活来的时候。人才能理解自己的情绪。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2028509490119864324",
+        "conversation_id": "2117488345203028292",
+        "created_at": "2026-11-03T05:25:37.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:25:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117488345203028292"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117488345203028292",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好想割手…好想好想…\n为什么要这么说…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T10:01:19.000Z",
+        "description": "想和小药娘🍥贴贴互fo～梦想是成为身体能自产雌激素的女孩子🏳️‍⚧️\n主人@nargiti/闺蜜@congng1327122/御用读者@zhuangxuexin/闺蜜@magkyusejinki/老婆@s00053233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 37,
+                "username": "nargiti"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "congng1327122"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "zhuangxuexin"
+              },
+              {
+                "end": 97,
+                "start": 83,
+                "username": "magkyusejinki"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "s00053233"
+              }
+            ]
+          }
+        },
+        "id": "1468883359090630657",
+        "is_identity_verified": false,
+        "location": "Stadtverband Saarbrücken, Saar",
+        "most_recent_tweet_id": "2117707869546332218",
+        "name": "安。",
+        "pinned_tweet_id": "2093966848358564277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468883359090630657/1646122098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093969952533536768/3JPhcmKn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 825,
+          "following_count": 2602,
+          "like_count": 31882,
+          "listed_count": 0,
+          "media_count": 322,
+          "tweet_count": 2022
+        },
+        "url": "",
+        "username": "ansiyao520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-02T16:38:24.000Z",
+        "description": "＝飘飘/友跨顺女/ESFP/最喜欢的宝宝@hydrogen_nia @Reisen250322/喜欢可爱的说话方式和颜文字/舞萌/音击/珠洲岛有栖厨/emu厨/情绪垃圾桶@mione_awa/总是很困zzz/需要自杀干预请随时私信 梦羽永远都在",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 20,
+                "username": "hydrogen_nia"
+              },
+              {
+                "end": 47,
+                "start": 34,
+                "username": "Reisen250322"
+              },
+              {
+                "end": 95,
+                "start": 85,
+                "username": "mione_awa"
+              }
+            ]
+          }
+        },
+        "id": "2028509490119864324",
+        "is_identity_verified": false,
+        "location": "奏坂学园",
+        "most_recent_tweet_id": "2117548880141472024",
+        "name": "ゆはね_てんし🎐🪽",
+        "pinned_tweet_id": "2029106548501524686",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2028509490119864324/1793248358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102733869661532160/Hil7ZoWR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 191,
+          "like_count": 638,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 997
+        },
+        "url": "",
+        "username": "Yuhane_ZZZ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

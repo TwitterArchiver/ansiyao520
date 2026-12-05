@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468883359090630657",
+    "conversation_id": "2124119231327322331",
+    "created_at": "2026-11-21T16:57:34.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T17:57:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124185464492216602"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2113284221477519360",
+          "start": 0,
+          "username": "MapleSugar1980"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124185464492216602",
+    "in_reply_to_user_id": "2113284221477519360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124119231327322331",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MapleSugar1980 赚够了钱记得及时收手。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 958,
+        "media_key": "3_2124119163048255488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpjH-4XYAABi40.jpg",
+        "width": 1276
+      },
+      {
+        "height": 1180,
+        "media_key": "3_2124119177413705728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpjI0ZWwAAqbgO.jpg",
+        "width": 2556
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2124119192882368512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpjJuBX0AA-TXr.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2124119214415896576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpjK-PXYAAuY5P.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468883359090630657",
+        "conversation_id": "2124119231327322331",
+        "created_at": "2026-11-21T16:57:34.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T17:57:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124185464492216602"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2113284221477519360",
+              "start": 0,
+              "username": "MapleSugar1980"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124185464492216602",
+        "in_reply_to_user_id": "2113284221477519360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124119231327322331",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MapleSugar1980 赚够了钱记得及时收手。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124119163048255488",
+            "3_2124119177413705728",
+            "3_2124119192882368512",
+            "3_2124119214415896576"
+          ]
+        },
+        "author_id": "2113284221477519360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2124119231327322331",
+        "created_at": "2026-11-21T12:34:23.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:34:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124119231327322331"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oZ4w61QGC7",
+              "end": 88,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2124119231327322331/photo/1",
+              "media_key": "3_2124119163048255488",
+              "start": 65,
+              "url": "https://t.co/oZ4w61QGC7"
+            },
+            {
+              "display_url": "pic.x.com/oZ4w61QGC7",
+              "end": 88,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2124119231327322331/photo/2",
+              "media_key": "3_2124119177413705728",
+              "start": 65,
+              "url": "https://t.co/oZ4w61QGC7"
+            },
+            {
+              "display_url": "pic.x.com/oZ4w61QGC7",
+              "end": 88,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2124119231327322331/photo/3",
+              "media_key": "3_2124119192882368512",
+              "start": 65,
+              "url": "https://t.co/oZ4w61QGC7"
+            },
+            {
+              "display_url": "pic.x.com/oZ4w61QGC7",
+              "end": 88,
+              "expanded_url": "https://x.com/MapleSugar1980/status/2124119231327322331/photo/4",
+              "media_key": "3_2124119214415896576",
+              "start": 65,
+              "url": "https://t.co/oZ4w61QGC7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124119231327322331",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124119163048255488"
+          },
+          {
+            "media_key": "3_2124119177413705728"
+          },
+          {
+            "media_key": "3_2124119192882368512"
+          },
+          {
+            "media_key": "3_2124119214415896576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1337,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "呵呵呵，咱要猛猛卖药，快快都来咱这里买药，绝对真实，童叟无欺，不是那种拿了钱就跑的骗子，是老实卖药的小本生意人，48小时内出单号 https://t.co/oZ4w61QGC7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T10:01:19.000Z",
+        "description": "想和小药娘🍥贴贴互fo～梦想是成为身体能自产雌激素的女孩子🏳️‍⚧️\n主人@nargiti/闺蜜@congng1327122/御用读者@zhuangxuexin/闺蜜@magkyusejinki/名誉老婆@s00053233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 37,
+                "username": "nargiti"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "congng1327122"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "zhuangxuexin"
+              },
+              {
+                "end": 97,
+                "start": 83,
+                "username": "magkyusejinki"
+              },
+              {
+                "end": 112,
+                "start": 102,
+                "username": "s00053233"
+              }
+            ]
+          }
+        },
+        "id": "1468883359090630657",
+        "is_identity_verified": false,
+        "location": "Stadtverband Saarbrücken, Saar",
+        "most_recent_tweet_id": "2124185464492216602",
+        "name": "安。",
+        "pinned_tweet_id": "2093966848358564277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468883359090630657/1646122098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093969952533536768/3JPhcmKn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 870,
+          "following_count": 2785,
+          "like_count": 32290,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 2070
+        },
+        "url": "",
+        "username": "ansiyao520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T15:01:03.000Z",
+        "description": "出生:2009.04.16｜HRT:——｜无证含糖(中断)｜Like:音乐 植物 UT&AUs｜od｜闺蜜:@ansiyao520｜姐姐:@KanoYumoe @LingYuqiu0612 @AmiyaArkCat｜妹妹:@cqbr2375 @miam1ku｜QQ:3783134292",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "ansiyao520"
+              },
+              {
+                "end": 79,
+                "start": 69,
+                "username": "KanoYumoe"
+              },
+              {
+                "end": 94,
+                "start": 80,
+                "username": "LingYuqiu0612"
+              },
+              {
+                "end": 107,
+                "start": 95,
+                "username": "AmiyaArkCat"
+              },
+              {
+                "end": 120,
+                "start": 111,
+                "username": "cqbr2375"
+              },
+              {
+                "end": 129,
+                "start": 121,
+                "username": "miam1ku"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Magkyusejinki",
+                "end": 23,
+                "expanded_url": "http://t.me/Magkyusejinki",
+                "start": 0,
+                "url": "https://t.co/JNNro12blJ"
+              }
+            ]
+          }
+        },
+        "id": "2113284221477519360",
+        "is_identity_verified": false,
+        "location": "索科特拉岛",
+        "most_recent_tweet_id": "2124181421572956592",
+        "name": "枫糖MapleSugar🍥🏳️‍⚧️(3.0)(普瑞、愈美药代)",
+        "pinned_tweet_id": "2124120190824628524",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113284221477519360/1792681583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118060830491295744/4YkubWPm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 718,
+          "following_count": 516,
+          "like_count": 6313,
+          "listed_count": 1,
+          "media_count": 36,
+          "tweet_count": 890
+        },
+        "url": "https://t.co/JNNro12blJ",
+        "username": "MapleSugar1980",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

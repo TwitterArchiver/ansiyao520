@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468883359090630657",
+    "conversation_id": "2118919405157613714",
+    "created_at": "2026-11-07T07:47:39.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T08:47:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118973643812471157"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1891118574556921856",
+          "start": 0,
+          "username": "mucute_qwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118973643812471157",
+    "in_reply_to_user_id": "1891118574556921856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118919405157613714",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mucute_qwq 哎呀。那不得难受死。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468883359090630657",
+        "conversation_id": "2118919405157613714",
+        "created_at": "2026-11-07T07:47:39.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:47:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118973643812471157"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1891118574556921856",
+              "start": 0,
+              "username": "mucute_qwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118973643812471157",
+        "in_reply_to_user_id": "1891118574556921856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118919405157613714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mucute_qwq 哎呀。那不得难受死。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1891118574556921856",
+        "conversation_id": "2118919405157613714",
+        "created_at": "2026-11-07T04:12:08.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:12:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118919405157613714"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118919405157613714",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1215,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "神了，舍曲林让我化学禁欲了。我现在下面完全出不来，但是我性欲很强，感觉快疯掉了。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T10:01:19.000Z",
+        "description": "想和小药娘🍥贴贴互fo～梦想是成为身体能自产雌激素的女孩子🏳️‍⚧️\n主人@nargiti/闺蜜@congng1327122/御用读者@zhuangxuexin/闺蜜@magkyusejinki/老婆@s00053233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 37,
+                "username": "nargiti"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "congng1327122"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "zhuangxuexin"
+              },
+              {
+                "end": 97,
+                "start": 83,
+                "username": "magkyusejinki"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "s00053233"
+              }
+            ]
+          }
+        },
+        "id": "1468883359090630657",
+        "is_identity_verified": false,
+        "location": "Stadtverband Saarbrücken, Saar",
+        "most_recent_tweet_id": "2118973643812471157",
+        "name": "安。",
+        "pinned_tweet_id": "2093966848358564277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468883359090630657/1646122098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093969952533536768/3JPhcmKn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 830,
+          "following_count": 2611,
+          "like_count": 31903,
+          "listed_count": 0,
+          "media_count": 322,
+          "tweet_count": 2031
+        },
+        "url": "",
+        "username": "ansiyao520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-16T13:33:20.000Z",
+        "description": "MTF | Re HRT Since 2026/11/4 | 🍬小证含糖 | 姐姐 @yfy465 | 未 SRS | 南林（NJFU）大一 Computer Science | 休学 RLE 中....",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 42,
+                "username": "yfy465"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mucute-qwq.github.io",
+                "end": 23,
+                "expanded_url": "https://mucute-qwq.github.io/",
+                "start": 0,
+                "url": "https://t.co/QMPIhtaFu3"
+              }
+            ]
+          }
+        },
+        "id": "1891118574556921856",
+        "is_identity_verified": false,
+        "location": "江苏 南京",
+        "most_recent_tweet_id": "2118966760535908518",
+        "name": "苏雨汐🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1891118574556921856/1783391506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073385377570918400/EpbOSPho_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 780,
+          "following_count": 324,
+          "like_count": 277,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 281
+        },
+        "url": "https://t.co/QMPIhtaFu3",
+        "username": "mucute_qwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

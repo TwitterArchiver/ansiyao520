@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468883359090630657",
+    "conversation_id": "2133738669542605039",
+    "created_at": "2026-12-18T13:07:28.000Z",
+    "display_text_range": [
+      16,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T14:07:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133912029358403921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2113284221477519360",
+          "start": 0,
+          "username": "MapleSugar1980"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133912029358403921",
+    "in_reply_to_user_id": "2113284221477519360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133738669542605039",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MapleSugar1980 因为你伤心是你的事。反正他死了他爽了。你吃药发疯的时候也不会管别人呀。他这么做不完全跟你一样吗。为什么要伤心呢。他只是做了自己想做的事而已。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468883359090630657",
+        "conversation_id": "2133738669542605039",
+        "created_at": "2026-12-18T13:07:28.000Z",
+        "display_text_range": [
+          16,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T14:07:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133912029358403921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2113284221477519360",
+              "start": 0,
+              "username": "MapleSugar1980"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133912029358403921",
+        "in_reply_to_user_id": "2113284221477519360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133738669542605039",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MapleSugar1980 因为你伤心是你的事。反正他死了他爽了。你吃药发疯的时候也不会管别人呀。他这么做不完全跟你一样吗。为什么要伤心呢。他只是做了自己想做的事而已。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113284221477519360",
+        "conversation_id": "2133738669542605039",
+        "created_at": "2026-12-18T01:38:36.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T02:38:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133738669542605039"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133738669542605039",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1477,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "咱对雪儿的思念迟早把咱逼疯，雪儿为什么要这样做呀，她明明很爱咱的呀……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T10:01:19.000Z",
+        "description": "想和小药娘🍥贴贴互fo～梦想是成为身体能自产雌激素的女孩子🏳️‍⚧️\n主人@nargiti/闺蜜@congng1327122/御用读者@zhuangxuexin/闺蜜@magkyusejinki/名誉老婆@s00053233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 37,
+                "username": "nargiti"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "congng1327122"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "zhuangxuexin"
+              },
+              {
+                "end": 97,
+                "start": 83,
+                "username": "magkyusejinki"
+              },
+              {
+                "end": 112,
+                "start": 102,
+                "username": "s00053233"
+              }
+            ]
+          }
+        },
+        "id": "1468883359090630657",
+        "is_identity_verified": false,
+        "location": "Stadtverband Saarbrücken, Saar",
+        "most_recent_tweet_id": "2133912029358403921",
+        "name": "安。",
+        "pinned_tweet_id": "2093966848358564277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468883359090630657/1646122098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093969952533536768/3JPhcmKn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 2898,
+          "like_count": 32459,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 2082
+        },
+        "url": "",
+        "username": "ansiyao520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T15:01:03.000Z",
+        "description": "这里是枫糖MapleSugar🍥🏳️‍⚧️喵～\n一个出生于2009年04月16日的进入到错误身体里的女孩子喵\n咱喜欢听很多种类型的音乐，喜欢养很多种类型的植物，还喜欢Undertale&AUs\nQQ:3783134292\n希望能与大家和睦共处呀\n最好的妹妹:@qiuqiansuoo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 129,
+                "username": "qiuqiansuoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Magkyusejinki",
+                "end": 23,
+                "expanded_url": "http://t.me/Magkyusejinki",
+                "start": 0,
+                "url": "https://t.co/JNNro12blJ"
+              }
+            ]
+          }
+        },
+        "id": "2113284221477519360",
+        "is_identity_verified": false,
+        "location": "索科特拉岛",
+        "most_recent_tweet_id": "2133860591273988415",
+        "name": "枫糖MapleSugar🍥🏳️‍⚧️(3.0)",
+        "pinned_tweet_id": "2129421376075481179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113284221477519360/1792681583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118060830491295744/4YkubWPm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 681,
+          "like_count": 10706,
+          "listed_count": 3,
+          "media_count": 69,
+          "tweet_count": 1521
+        },
+        "url": "https://t.co/JNNro12blJ",
+        "username": "MapleSugar1980",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

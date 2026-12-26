@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468883359090630657",
+    "conversation_id": "2131661742526865642",
+    "created_at": "2026-12-12T23:25:25.000Z",
+    "display_text_range": [
+      17,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T00:25:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131893214198247564"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1751306897985298432",
+          "start": 0,
+          "username": "Rorochan___2001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131893214198247564",
+    "in_reply_to_user_id": "1751306897985298432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131661742526865642",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rorochan___2001 其实连“跨”都不需要。不需要跨去。而本身就在女性的性别划分里。岂不美哉。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468883359090630657",
+        "conversation_id": "2131661742526865642",
+        "created_at": "2026-12-12T23:25:25.000Z",
+        "display_text_range": [
+          17,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T00:25:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131893214198247564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1751306897985298432",
+              "start": 0,
+              "username": "Rorochan___2001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131893214198247564",
+        "in_reply_to_user_id": "1751306897985298432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131661742526865642",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rorochan___2001 其实连“跨”都不需要。不需要跨去。而本身就在女性的性别划分里。岂不美哉。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751306897985298432",
+        "conversation_id": "2131661742526865642",
+        "created_at": "2026-12-12T08:05:38.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T09:05:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131661742526865642"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131661742526865642",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 7645,
+          "like_count": 115,
+          "quote_count": 1,
+          "reply_count": 18,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "为什么总有人追求那一张白纸呢？\n除非是为了购药取药方便…易性症这个“症”字看着不刺眼吗？作为跨性别者，我不认为大家天赋人权的选择是“症”。\n争先恐后地抢夺一张证明自己“有病”的证明，让人感到悲凉。\n有了“症”证，也不代表跨儿就会被劳保社会多包容半分，那绝非通行证，反倒是多了几分权媚和卑微。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T10:01:19.000Z",
+        "description": "想和小药娘🍥贴贴互fo～梦想是成为身体能自产雌激素的女孩子🏳️‍⚧️\n主人@nargiti/闺蜜@congng1327122/御用读者@zhuangxuexin/闺蜜@magkyusejinki/名誉老婆@s00053233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 37,
+                "username": "nargiti"
+              },
+              {
+                "end": 62,
+                "start": 48,
+                "username": "congng1327122"
+              },
+              {
+                "end": 80,
+                "start": 67,
+                "username": "zhuangxuexin"
+              },
+              {
+                "end": 97,
+                "start": 83,
+                "username": "magkyusejinki"
+              },
+              {
+                "end": 112,
+                "start": 102,
+                "username": "s00053233"
+              }
+            ]
+          }
+        },
+        "id": "1468883359090630657",
+        "is_identity_verified": false,
+        "location": "Stadtverband Saarbrücken, Saar",
+        "most_recent_tweet_id": "2131893214198247564",
+        "name": "安。",
+        "pinned_tweet_id": "2093966848358564277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468883359090630657/1646122098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093969952533536768/3JPhcmKn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 2871,
+          "like_count": 32425,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 2078
+        },
+        "url": "",
+        "username": "ansiyao520",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-27T18:11:27.000Z",
+        "description": "爱拍照的她 (𝐒𝐡𝐞/𝐇𝐞𝐫)┋“从明天起，做一个幸福的人” — 海子┋📷 @Rorochan__2001 ✨┋𝐈𝐍𝐅𝐉-𝐓 ┋不能不看书正如不能不拍照┋双相LV.99┋我爱的人也爱我┋欢迎互fo✨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 38,
+                "username": "Rorochan__2001"
+              }
+            ]
+          }
+        },
+        "id": "1751306897985298432",
+        "is_identity_verified": false,
+        "location": "病棟81號 🏥",
+        "most_recent_tweet_id": "2131802592128954609",
+        "name": "辰辰不爱吃菠菜🏳️‍⚧️",
+        "pinned_tweet_id": "2045911170553700803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751306897985298432/1794759211",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117597143708168192/tmv-iQ_v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 170,
+          "following_count": 218,
+          "like_count": 4304,
+          "listed_count": 0,
+          "media_count": 355,
+          "tweet_count": 1338
+        },
+        "url": "",
+        "username": "Rorochan___2001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
